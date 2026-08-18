@@ -170,6 +170,6 @@ Attribution requested; endorsement not implied.
 
 ---
 
-Developed by Kishor Akshinthala, a financial-services technology and AI
+Developed by [Kishor Akshinthala](https://www.linkedin.com/in/kishorakshinthala/), a financial-services technology and AI
 practitioner focused on the practical governance, evaluation, and deployment of
 AI in regulated environments.

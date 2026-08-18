@@ -67,6 +67,17 @@ competent reviewer could reasonably reject:
    considered disagreement with the direction of a supervisory change and is
    marked as such.
 
+## Author interest
+
+The author is the founder and chief executive of CAIBots, a company that
+builds agentic AI systems for regulated industries. Several of this
+framework's positions, if adopted, would raise governance expectations for
+vendors in that category, including the author's — the strong evidentiary
+posture, the tested-disablement requirement, and the contingency position all
+increase what a bank should ask of an agentic AI vendor. Readers should
+nonetheless weigh the framework's positions with that interest in view. This
+is the only mention of the company in this repository, by design.
+
 ## Practical limits
 
 **The controls are demanding.** Several — INV-004, MAT-003, VAL-002, VAL-003,
