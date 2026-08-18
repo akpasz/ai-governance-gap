@@ -1,0 +1,133 @@
+# Source register for ai-governance-gap
+#
+# Every material regulatory assertion in this repository traces to an entry here.
+# status values: current | superseded | rescinded | announced | context
+#
+# This register is maintained manually. It is not automatically monitored.
+# See sources/README.md for the review process and its limits.
+
+register_version: "0.1.0"
+last_full_verification: "2026-08-17"
+
+sources:
+
+  - id: SR26-2
+    title: "Revised Guidance on Model Risk Management (SR 26-2) and attachment"
+    issuer: "Board of Governors of the Federal Reserve System"
+    joint_issuers:
+      - "Office of the Comptroller of the Currency"
+      - "Federal Deposit Insurance Corporation"
+    date: "2026-04-17"
+    type: "supervisory guidance"
+    binding: false
+    url: "https://www.federalreserve.gov/supervisionreg/srletters/SR2602.htm"
+    attachment_url: "https://www.federalreserve.gov/supervisionreg/srletters/SR2602a1.pdf"
+    status: current
+    last_verified: "2026-08-17"
+    relevance: >
+      Primary source throughout. Defines "model", excludes generative and
+      agentic AI from scope, establishes the purpose-and-exposure materiality
+      construct, and states that the guidance does not set forth enforceable
+      standards.
+    sections_used: [01, 02, 03, 04, 05, 06, 07, 08, 09]
+
+  - id: OCC-2026-13
+    title: "Model Risk Management: Revised Guidance (Bulletin 2026-13)"
+    issuer: "Office of the Comptroller of the Currency"
+    date: "2026-04-17"
+    type: "supervisory guidance"
+    binding: false
+    url: "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-13.html"
+    status: current
+    last_verified: "2026-08-17"
+    relevance: >
+      OCC issuance of the same interagency guidance. Confirms the generative
+      and agentic AI scope treatment and the $30bn applicability expectation.
+      Records the OCC rescissions and the planned request for information.
+    sections_used: [01, 02, 03, 04, 05, 06, 07, 08, 09]
+
+  - id: SR11-7
+    title: "Guidance on Model Risk Management (SR 11-7)"
+    issuer: "Board of Governors of the Federal Reserve System / OCC"
+    date: "2011-04-04"
+    type: "supervisory guidance"
+    binding: false
+    url: "https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm"
+    status: superseded
+    superseded_by: SR26-2
+    superseded_date: "2026-04-17"
+    last_verified: "2026-08-17"
+    relevance: >
+      Referenced only to record that it is superseded, and in Section 07 to
+      note that its explicit vendor contingency planning expectation was not
+      carried forward. Must not be cited as current guidance anywhere.
+    sections_used: [07, 09]
+
+  - id: SR21-8
+    title: >
+      Interagency Statement on Model Risk Management for Bank Systems
+      Supporting Bank Secrecy Act/Anti-Money Laundering Compliance
+    issuer: "Federal Reserve / OCC / FDIC"
+    date: "2021-04-09"
+    type: "interagency statement"
+    binding: false
+    status: superseded
+    superseded_by: SR26-2
+    superseded_date: "2026-04-17"
+    last_verified: "2026-08-17"
+    relevance: >
+      Referenced only to record that it is superseded. Institutions with
+      BSA/AML model governance built on this statement should note it no
+      longer stands.
+    sections_used: [01]
+
+  - id: OCC-RESCISSIONS-2026
+    title: >
+      OCC Bulletins 2011-12, 2021-19, 1997-24 and appendix, and the
+      Model Risk Management booklet of the Comptroller's Handbook
+    issuer: "Office of the Comptroller of the Currency"
+    date: "2026-04-17"
+    type: "rescission"
+    status: rescinded
+    last_verified: "2026-08-17"
+    relevance: >
+      Rescinded by OCC Bulletin 2026-13. Listed so that institutions can
+      identify internal policy citations requiring update.
+    sections_used: [01]
+
+  - id: AGENCIES-RFI-AI
+    title: >
+      Planned request for information on model risk management,
+      considering banks' use of AI including generative and agentic AI
+    issuer: "OCC / Federal Reserve / FDIC"
+    date: null
+    type: "request for information"
+    status: announced
+    last_verified: "2026-08-17"
+    relevance: >
+      Announced in the OCC's 17 April 2026 press release and bulletin as
+      planned "in the near future". Not issued as of last verification.
+      If issued, this repository requires review; several positions may
+      need revision and some may be superseded.
+    sections_used: [01, 09]
+    action_on_change: "Full repository review. Update CHANGELOG and re-verify all sections."
+
+  - id: FED-SPEECH-BOWMAN-2026-05
+    title: "Artificial Intelligence in the Financial System"
+    issuer: "Federal Reserve (Vice Chair for Supervision Michelle W. Bowman)"
+    date: "2026-05-01"
+    type: "speech"
+    binding: false
+    url: "https://www.federalreserve.gov/newsevents/speech/files/bowman20260501a.pdf"
+    status: context
+    last_verified: "2026-08-17"
+    relevance: >
+      Context only; a speech is not guidance. Confirms the agencies' rationale
+      for the scope amendment (prior guidance applied beyond its original
+      purpose), states the expectation that other risk-management and
+      governance practices support generative and agentic AI adoption, and
+      signals a forthcoming revision of third-party risk-management guidance
+      and an FSB report on AI sound practices for consultation.
+    sections_used: []
+    note: >
+      The third-party guidance signal is a monitoring trigger for framework/07.

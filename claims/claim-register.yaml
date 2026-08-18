@@ -1,0 +1,82 @@
+# Claim register — ai-governance-gap
+#
+# Material claims made by this repository, classified and traced.
+# type: regulatory_fact | framework_interpretation | proposed_control
+# A regulatory_fact must carry a source id from sources/source-register.yaml.
+# Interpretations and proposed controls carry source: null by construction —
+# that is the point of classifying them.
+
+register_version: "0.1.0"
+last_verified: "2026-08-17"
+
+claims:
+  - id: CLAIM-001
+    statement: "SR 26-2 supersedes and replaces SR 11-7 and SR 21-8, effective 17 April 2026."
+    type: regulatory_fact
+    source: SR26-2
+    sections: ["01"]
+  - id: CLAIM-002
+    statement: "Generative AI and agentic AI models are not within the scope of the revised model risk guidance."
+    type: regulatory_fact
+    source: SR26-2
+    sections: ["01", "09"]
+  - id: CLAIM-003
+    statement: "The revised guidance's principles apply to traditional statistical and quantitative models and to non-generative, non-agentic AI models."
+    type: regulatory_fact
+    source: SR26-2
+    sections: ["01"]
+  - id: CLAIM-004
+    statement: "The revised guidance does not set forth enforceable standards, and non-compliance will not result in supervisory criticism; supervisory action remains possible for violations of law or unsafe or unsound practices."
+    type: regulatory_fact
+    source: SR26-2
+    sections: ["01"]
+  - id: CLAIM-005
+    statement: "Model purpose, together with model exposure, determines model materiality under the revised guidance."
+    type: regulatory_fact
+    source: SR26-2
+    sections: ["03"]
+  - id: CLAIM-006
+    statement: "The agencies plan a request for information addressing model risk management and banks' use of AI; it had not been issued as of 17 August 2026."
+    type: regulatory_fact
+    source: OCC-2026-13
+    sections: ["01", "09"]
+  - id: CLAIM-007
+    statement: "The exclusion of generative and agentic AI appears transitional in context; the guidance sets no expiration and makes no risk determination about the excluded systems."
+    type: framework_interpretation
+    source: null
+    sections: ["01"]
+  - id: CLAIM-008
+    statement: "An independently qualifying quantitative model retains its applicable model risk identity when a generative component supplies its inputs; the generative component is not thereby brought within the revised guidance; the interface requires separate governance treatment."
+    type: framework_interpretation
+    source: null
+    sections: ["01", "02"]
+  - id: CLAIM-009
+    statement: "The purpose-and-exposure materiality construct requires extension with an authority dimension for systems whose output can be an action rather than an estimate."
+    type: framework_interpretation
+    source: null
+    sections: ["03"]
+  - id: CLAIM-010
+    statement: "Provider-initiated change is a distinct change class from institution-initiated change; provider notification is evidence of change awareness, not evidence that the institution's controls detected and assessed the change."
+    type: framework_interpretation
+    source: null
+    sections: ["05", "09"]
+  - id: CLAIM-011
+    statement: "A consequential output that cannot be associated with the material system, model version, and configuration that produced it represents an incomplete evidentiary record."
+    type: proposed_control
+    source: null
+    sections: ["05"]
+  - id: CLAIM-012
+    statement: "Application-level testing does not validate the foundation model; foundation model characterisation is a substitute for validation, not validation."
+    type: framework_interpretation
+    source: null
+    sections: ["04", "09"]
+  - id: CLAIM-013
+    statement: "Contingency planning remains warranted for hosted foundation model dependencies notwithstanding that the explicit contingency expectation in superseded guidance was not carried forward."
+    type: proposed_control
+    source: null
+    sections: ["07"]
+  - id: CLAIM-014
+    statement: "A human checkpoint whose effectiveness has not been tested does not reduce a system's assessed control tier."
+    type: proposed_control
+    source: null
+    sections: ["03", "06"]

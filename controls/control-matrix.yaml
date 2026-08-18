@@ -1,0 +1,359 @@
+# Consolidated control matrix — ai-governance-gap
+#
+# 36 controls consolidated from framework sections 02-08.
+# Full statements, evidence lists, and rationale live in the framework sections.
+# This file is the machine-readable index.
+#
+# tier_min: lowest control tier at which the control applies (see framework/03)
+# All controls are PROPOSED CONTROLS. None is a regulatory requirement.
+# basis: 'adapted' = concept anchored in current guidance text (cited in the
+#   section's SOURCE material); 'proposed' = wholly framework-originated.
+#   All 36 remain proposals either way.
+
+matrix_version: "0.1.0"
+sources_verified: "2026-08-17"
+control_count: 36
+
+controls:
+
+  # --- Inventory (framework/02) ---
+  - id: INV-001
+    basis: adapted
+    section: "02"
+    objective: "Authoritative inventory record for every AI-enabled workflow"
+    risk_short: "Workflows operate without a recorded system boundary"
+    owner: "AI system business owner"
+    tier_min: 1
+    frequency: "onboarding and material change"
+    severity: high
+  - id: INV-002
+    basis: proposed
+    section: "02"
+    objective: "Preserve component-level governance identity in hybrid workflows"
+    risk_short: "Hybrid architectures collapsed into one classification"
+    owner: "AI governance owner"
+    tier_min: 1
+    frequency: "onboarding and material change"
+    severity: high
+  - id: INV-003
+    basis: proposed
+    section: "02"
+    objective: "Every out-of-scope determination has an accepted receiving owner"
+    risk_short: "Governance responsibility ambiguous after out-of-scope finding"
+    owner: "second-line governance function"
+    tier_min: 1
+    frequency: "at determination and re-determination"
+    severity: high
+  - id: INV-004
+    basis: proposed
+    section: "02"
+    objective: "Recorded authority matches effective production configuration"
+    risk_short: "Documented permissions diverge from production"
+    owner: "system owner, verified by second line"
+    tier_min: 2
+    frequency: "periodic and on permission change"
+    severity: high
+  - id: INV-005
+    basis: proposed
+    section: "02"
+    objective: "Configuration records support point-in-time reconstruction"
+    risk_short: "Version records insufficient to reconstruct system state"
+    owner: "system owner"
+    tier_min: 2
+    frequency: "continuous with periodic verification"
+    severity: medium
+
+  # --- Materiality and tiering (framework/03) ---
+  - id: MAT-001
+    basis: adapted
+    section: "03"
+    objective: "Tier derived from separate materiality and authority assessments"
+    risk_short: "Control intensity applied uniformly rather than proportionately"
+    owner: "business owner, reviewed by second line"
+    tier_min: 1
+    frequency: "onboarding and trigger events"
+    severity: high
+  - id: MAT-002
+    basis: proposed
+    section: "03"
+    objective: "Tier reflects effective rather than intended authority"
+    risk_short: "Tier assigned from documented intent"
+    owner: "second-line governance function"
+    tier_min: 1
+    frequency: "at tier assignment and permission change"
+    severity: high
+  - id: MAT-003
+    basis: proposed
+    section: "03"
+    objective: "Human gates credited in tiering are demonstrably effective"
+    risk_short: "Untested gate reduces assessed tier"
+    owner: "business owner, validated by second line"
+    tier_min: 2
+    frequency: "at tier assignment and periodically"
+    severity: high
+  - id: MAT-004
+    basis: adapted
+    section: "03"
+    objective: "Immaterial classifications carry monitored expiry conditions"
+    risk_short: "Immaterial systems become material undetected"
+    owner: "AI governance function"
+    tier_min: 1
+    frequency: periodic
+    severity: medium
+  - id: MAT-005
+    basis: adapted
+    section: "03"
+    objective: "Materiality assessed in aggregate across shared dependencies"
+    risk_short: "Common-mode exposure across individually immaterial systems"
+    owner: "AI governance function"
+    tier_min: 1
+    frequency: periodic
+    severity: medium
+
+  # --- Validation (framework/04) ---
+  - id: VAL-001
+    basis: proposed
+    section: "04"
+    objective: "Every validation record states its object and its limits"
+    risk_short: "Application testing recorded as foundation model validation"
+    owner: "validation function"
+    tier_min: 2
+    frequency: "at each validation"
+    severity: high
+  - id: VAL-002
+    basis: proposed
+    section: "04"
+    objective: "Validation cases discriminate; verified by deliberate corruption"
+    risk_short: "Suite lacks discriminative power; a broken system passes"
+    owner: "validation function"
+    tier_min: 2
+    frequency: "at each corpus version"
+    severity: high
+  - id: VAL-003
+    basis: proposed
+    section: "04"
+    objective: "Validation retains a baseline supporting change detection"
+    risk_short: "No comparison point when the provider changes the model"
+    owner: "validation function"
+    tier_min: 2
+    frequency: "at each validation"
+    severity: high
+  - id: VAL-004
+    basis: proposed
+    section: "04"
+    objective: "Interfaces validated as objects in their own right"
+    risk_short: "Boundary validated by neither component owner"
+    owner: "interface accountable owner"
+    tier_min: 2
+    frequency: "onboarding and either component change"
+    severity: high
+  - id: VAL-005
+    basis: proposed
+    section: "04"
+    objective: "Verifiable and unverifiable assessment reported separately"
+    risk_short: "Tasks without ground truth scored as if determinable"
+    owner: "validation function"
+    tier_min: 2
+    frequency: "at each validation"
+    severity: medium
+
+  # --- Monitoring and drift (framework/05) ---
+  - id: MON-001
+    basis: proposed
+    section: "05"
+    objective: "Consequential outputs reconstructible to system state"
+    risk_short: "Cannot establish what produced a decision"
+    owner: "system owner"
+    tier_min: 3
+    frequency: "continuous at execution"
+    severity: high
+  - id: MON-002
+    basis: proposed
+    section: "05"
+    objective: "Reproducibility limitations explicit, accepted, remediated"
+    risk_short: "Limitation absorbed silently rather than assessed"
+    owner: "system owner, accepted by risk authority"
+    tier_min: 2
+    frequency: "onboarding and dependency change"
+    severity: high
+  - id: MON-003
+    basis: proposed
+    section: "05"
+    objective: "Detect provider-initiated change"
+    risk_short: "Model changes with no event in institutional records"
+    owner: "AI governance function"
+    tier_min: 2
+    frequency: "continuous, with periodic re-measurement"
+    severity: high
+  - id: MON-004
+    basis: adapted
+    section: "05"
+    objective: "Detect behavioural change absent a failure signal"
+    risk_short: "Silent drift invisible to availability monitoring"
+    owner: "system owner, reviewed by second line"
+    tier_min: 2
+    frequency: "by tier"
+    severity: high
+  - id: MON-005
+    basis: proposed
+    section: "05"
+    objective: "Leading indicators trigger investigation"
+    risk_short: "Rising override rates recorded but never analysed"
+    owner: "business owner"
+    tier_min: 2
+    frequency: periodic
+    severity: medium
+  - id: MON-006
+    basis: proposed
+    section: "05"
+    objective: "Anticipate forced migration on deprecation"
+    risk_short: "Deprecation timeline does not permit revalidation"
+    owner: "vendor relationship owner"
+    tier_min: 2
+    frequency: periodic
+    severity: medium
+
+  # --- Challenge and oversight (framework/06) ---
+  - id: CHA-001
+    basis: adapted
+    section: "06"
+    objective: "Challenge capability assessed against contestable areas"
+    risk_short: "Challenger cannot contest the decisions carrying risk"
+    owner: "second-line governance function"
+    tier_min: 3
+    frequency: "onboarding and periodically"
+    severity: high
+  - id: CHA-002
+    basis: adapted
+    section: "06"
+    objective: "Challenge is substantive and evidenced"
+    risk_short: "Challenge documented without any decision contested"
+    owner: "challenge function"
+    tier_min: 3
+    frequency: "validation and material change"
+    severity: medium
+  - id: CHA-003
+    basis: proposed
+    section: "06"
+    objective: "Credited oversight designed to be effective"
+    risk_short: "Reviewer not positioned to detect the target error"
+    owner: "business owner"
+    tier_min: 2
+    frequency: "at design and on change"
+    severity: high
+  - id: CHA-004
+    basis: proposed
+    section: "06"
+    objective: "Oversight quality monitored as a control"
+    risk_short: "Automation bias and volume degrade oversight undetected"
+    owner: "business owner, reviewed by second line"
+    tier_min: 2
+    frequency: periodic
+    severity: high
+  - id: CHA-005
+    basis: proposed
+    section: "06"
+    objective: "Material qualification survives across workflow stages"
+    risk_short: "Caveats summarised away before human review"
+    owner: "interface accountable owner"
+    tier_min: 2
+    frequency: "at design and workflow change"
+    severity: medium
+
+  # --- Third party (framework/07) ---
+  - id: TPR-001
+    basis: proposed
+    section: "07"
+    objective: "Provider characterisation distinguished from institutional validation"
+    risk_short: "Provider benchmarks filed as validation"
+    owner: "validation function"
+    tier_min: 2
+    frequency: "onboarding and evidence update"
+    severity: high
+  - id: TPR-002
+    basis: proposed
+    section: "07"
+    objective: "Assumed contractual protections verified as executed"
+    risk_short: "Notification, versioning, data terms assumed but absent"
+    owner: "vendor relationship owner with legal"
+    tier_min: 2
+    frequency: "onboarding, renewal, terms change"
+    severity: high
+  - id: TPR-003
+    basis: proposed
+    section: "07"
+    objective: "Contingency for model unavailability, deprecation, withdrawal"
+    risk_short: "Capability halts with no fallback; no artifact held"
+    owner: "vendor relationship owner with system owner"
+    tier_min: 3
+    frequency: "onboarding and periodically"
+    severity: high
+    note: >
+      Framework position running against the removal of the explicit
+      contingency expectation in the revised guidance. Not a supervisory
+      expectation. See framework/07 §3.
+  - id: TPR-004
+    basis: proposed
+    section: "07"
+    objective: "Provider concentration visible and owned"
+    risk_short: "Aggregate provider exposure unexamined"
+    owner: "AI governance function"
+    tier_min: 1
+    frequency: periodic
+    severity: medium
+  - id: TPR-005
+    basis: proposed
+    section: "07"
+    objective: "Limits of obtainable provider evidence recorded"
+    risk_short: "Unobtainable evidence recorded as diligence completed"
+    owner: "vendor relationship owner"
+    tier_min: 2
+    frequency: "onboarding and evidence refresh"
+    severity: medium
+
+  # --- Change, incident, disablement (framework/08) ---
+  - id: CHG-001
+    basis: proposed
+    section: "08"
+    objective: "Full behavioural change surface under governance"
+    risk_short: "Prompts, corpora, permissions change outside change control"
+    owner: "system owner"
+    tier_min: 2
+    frequency: "per change"
+    severity: high
+  - id: CHG-002
+    basis: proposed
+    section: "08"
+    objective: "Change classified by consequence, not technical size"
+    risk_short: "One-line permission grant classified minor"
+    owner: "second-line governance function"
+    tier_min: 2
+    frequency: "per change"
+    severity: high
+  - id: CHG-003
+    basis: proposed
+    section: "08"
+    objective: "Detected provider change routed through assessment and decision"
+    risk_short: "Provider change accepted by default"
+    owner: "AI governance function"
+    tier_min: 2
+    frequency: "per detected change"
+    severity: high
+  - id: CHG-004
+    basis: proposed
+    section: "08"
+    objective: "AI-specific failures enter incident management and feed validation"
+    risk_short: "Characteristic failures produce no operational signal"
+    owner: "business owner with AI governance function"
+    tier_min: 2
+    frequency: "per incident"
+    severity: high
+  - id: CHG-005
+    basis: proposed
+    section: "08"
+    objective: "Graduated, exercisable disablement"
+    risk_short: "All-or-nothing disablement, untested, never used"
+    owner: "system owner with business owner"
+    tier_min: 3
+    frequency: "onboarding and periodic test"
+    severity: high
