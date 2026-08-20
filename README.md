@@ -56,6 +56,9 @@ failing system does that a passing one does not.
   framework-originated, and each carries a `basis` field saying which
 - **2 templates**, **1 checklist**, **2 synthetic worked examples**
 - A **source register** recording what is current, superseded, and rescinded
+- **Related work** - [regeval-fixtures](https://github.com/akpasz/regeval-fixtures) is a
+  synthetic validation corpus built to the discrimination standard proposed in
+  Section 04. Separate repository, same author, published openly.
 
 ## What this does not provide
 
